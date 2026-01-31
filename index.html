@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tharushi | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark">
+
+<header class="navbar">
+  <div class="logo">
+    <div class="logo-badge"></div>
+    <div>D</div>
+  </div>
+
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="nav-actions">
+    <button id="toggleTheme" class="theme-btn">🌙</button>
+    <button id="menuBtn" class="menu-btn">☰</button>
+  </div>
+</header>
+
+<main class="container">
+  <section class="grid-2">
+    <div class="card hero">
+      <div class="kicker"><span class="dot"></span> Available for Internships / Freelance</div>
+      <h2>Hello, I'm</h2>
+      <h1>Dulanjali De Silva</h1>
+      <div class="typing"></div>
+
+      <div class="hero-actions">
+        <a class="btn primary" href="Dulanjali CV Resume.pdf" download>⬇ Download CV</a>
+        <a class="btn" href="projects.html">View Projects →</a>
+        <a class="btn ghost" href="contact.html">Contact</a>
+      </div>
+
+      <div class="section-title" style="margin-top:22px;">
+        <h3>Quick Intro</h3>
+        <p>Web • UI/UX • AI Concepts</p>
+      </div>
+      <div class="card padded" style="background: rgba(255,255,255,0.06);">
+        <p style="margin:0; color:var(--muted); line-height:1.8;">
+          IT undergraduate passionate about building clean web experiences, UI design, and exploring AI-based solutions.
+          I love crafting modern interfaces with smooth animations and user-friendly flows.
+        </p>
+      </div>
+    </div>
+
+    <aside class="card profile">
+      <div class="avatar">
+        <!-- Optional: put your photo: assets/profile.jpg -->
+        <img src="D.jpg" alt="profile"> 
+      </div>
+
+      <div class="pills">
+        <div class="pill">Laravel</div>
+        <div class="pill">HTML / CSS / JS</div>
+        <div class="pill">UI Design</div>
+        <div class="pill">MySQL</div>
+        <div class="pill">AI Enthusiast</div>
+      </div>
+
+      <a class="btn" href="about.html">More About Me →</a>
+    </aside>
+  </section>
+
+  <!-- Chatbot (optional) -->
+
+<button class="chat-fab" id="chatFab" aria-label="Open chatbot" title="Portfolio Bot">
+  🤖
+  <span class="chat-badge"></span>
+</button>
+
+<div class="chat-window" id="chatWindow" aria-hidden="true">
+  <div class="chat-top">
+    <div class="chat-title">🤖 Portfolio Bot</div>
+    <button class="chat-close" id="chatClose" aria-label="Close chatbot">✕</button>
+  </div>
+
+  <div id="chatbox" class="chat-body"></div>
+
+  <div class="chat-bottom">
+    <input type="text" id="userInput" placeholder="Ask me something..." />
+    <button class="chat-send" onclick="sendMessage()" aria-label="Send message">➤</button>
+  </div>
+</div>
+
+
+  <footer>© 2026 Tharushi</footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact | Tharushi</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark">
+
+<header class="navbar">
+  <div class="logo">
+    <div class="logo-badge"></div>
+    <div>D<span>•</span> Portfolio</div>
+  </div>
+
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="nav-actions">
+    <button id="toggleTheme" class="theme-btn">🌙</button>
+    <button id="menuBtn" class="menu-btn">☰</button>
+  </div>
+</header>
+
+<main class="container">
+  <div class="section-title">
+    <h3>Contact</h3>
+    <p>Let’s talk</p>
+  </div>
+
+  <section class="grid-2">
+    <div class="card padded">
+      <h4 style="margin-top:0;">Send a message</h4>
+
+      <!-- UI only. To actually send email, you can connect this to Formspree / backend later -->
+      <form class="form" onsubmit="event.preventDefault(); alert('Message sent (demo). Connect backend to make it real!');">
+        <input class="input" type="text" placeholder="Your Name" required>
+        <input class="input" type="email" placeholder="Your Email" required>
+        <textarea class="input" placeholder="Your Message" required></textarea>
+        <button class="btn primary" type="submit">Send Message</button>
+      </form>
+    </div>
+
+    <div class="card padded">
+      <h4 style="margin-top:0;">Connect with me</h4>
+      <p style="color:var(--muted); line-height:1.9;">
+        You can reach me through socials too.
+      </p>
+
+      <div class="social">
+        <a href="#" target="_blank">LinkedIn</a>
+        <a href="#" target="_blank">GitHub</a>
+        <a href="#" target="_blank">Instagram</a>
+        <a href="mailto:tharushidesilva019@gmail.com">Email</a>
+      </div>
+
+      <div class="section-title">
+        <h3>Quick Links</h3>
+        <p>Explore</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn" href="projects.html">Projects</a>
+        <a class="btn" href="about.html">About</a>
+        <a class="btn primary" href="index.html">Home</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>© 2026 Tharushi</footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
